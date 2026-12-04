@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ChessMoveCalc provides a free, web‑based chess move calculator powered by Stockfish. Users can input FEN or PGN positions, receive up to three candidate best moves, view principal variation boards, and get plain‑English explanations of algebraic notation. The service also offers AI‑assisted calculations such as Elo rating changes, win probabilities, tournament performance ratings, and FEN validation, all via a streamable HTTP MCP endpoint without requiring an API key.
+ChessMoveCalc provides a free, web‑based chess move calculator powered by Stockfish. Users can import PGN or FEN positions, receive up to three candidate best moves, view principal variation lines, and get plain‑English explanations of algebraic notation. The service also offers rating calculations such as Elo changes, expected scores, and tournament performance ratings, all without requiring an API key. It is designed for AI assistants and developers needing quick chess analysis via a simple HTTP endpoint.
 
-**Areas:** Company · Chess · Calculator · Stockfish · FreeAPI
+**Areas:** Chess · Calculator · Stockfish · ChessEngine · AI
 
 ## ChessMoveCalc on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for ChessMoveCalc is published on APIs.io rather than in thi
 
 ### APIs (1)
 
-- [ChessMoveCalc MCP](https://apis.io/apis/chessmovecalc/chessmovecalc-mcp/) — Free remote MCP endpoint providing chess calculations such as Elo rating changes, expected scores, tournament performance ratings, FEN validation, and…
+- [ChessMoveCalc MCP](https://apis.io/apis/chessmovecalc/chessmovecalc-mcp/) — Free MCP endpoint providing chess calculations such as Elo rating changes, win probability, performance rating, FEN validation and move explanations.
 
 ### Published properties
 
@@ -93,13 +93,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://chessmovecalc.com/)
 - [Documentation](https://chessmovecalc.com/mcp/)
 - [Getting started](https://chessmovecalc.com/blog/chess-board-setup/)
+- [API reference](https://chessmovecalc.com/api/mcp)
 - [Blog](https://chessmovecalc.com/blog/)
 - [Terms of service](https://chessmovecalc.com/terms-and-conditions/)
 - [Privacy policy](https://chessmovecalc.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 13.6** — emerging · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 14.9** — emerging · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
@@ -107,7 +108,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 23.8 |
+| Developer ergonomics | 31.0 |
 | Access clarity | 17.0 |
 
 **Agent readiness 3.0** — human-only
@@ -141,7 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chessmovecalc/](https://apis.io/providers/chessmovecalc/).
 
